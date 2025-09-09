@@ -49,7 +49,6 @@
   padding-bottom: 0.5rem;
 }
 
-/* --- โค้ดใหม่สำหรับแถวการแข่งขันใน Sidebar --- */
 .mini-match-row {
   display: flex;
   align-items: center;
@@ -64,7 +63,7 @@
 }
 
 .team-name {
-  width: 40px; /* กำหนดความกว้างให้ชื่อย่อของทีม */
+  width: 40px; 
   text-align: center;
 }
 

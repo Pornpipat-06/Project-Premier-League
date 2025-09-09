@@ -1,5 +1,5 @@
 .header {
-  background-color: #37003c; /* สีม่วงของ Premier League */
+  background-color: #37003c; 
   color: white;
   padding: 1rem 2rem;
 }
@@ -35,5 +35,5 @@
 
 .header-nav a:hover,
 .header-nav a.active {
-  border-bottom-color: #00ff85; /* สีเขียวของ Premier League */
+  border-bottom-color: #00ff85; 
 }

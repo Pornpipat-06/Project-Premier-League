@@ -26,7 +26,7 @@ const About = () => {
         </p>
         <hr />
         <p className="credit">
-          Developed by [ชื่อของคุณ] as a coding practice project. 
+          Developed by NutKunG And Kashizd as a coding practice project. 
           All data is for demonstration purposes only.
         </p>
       </div>

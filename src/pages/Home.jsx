@@ -2,7 +2,6 @@ import React from 'react';
 import { Link } from 'react-router-dom';
 import './Home.css';
 
-// --- Import รูปภาพและโลโก้ ---
 import mainArticleImage from '../assets/images/main-article.png';
 import arsenalLogo from '../assets/images/logos/arsenal.png';
 import nottinghamLogo from '../assets/images/logos/nottingham.png';
@@ -15,7 +14,6 @@ import chelseaLogo from '../assets/images/logos/chelsea.png';
 import manchesterunitedLogo from '../assets/images/logos/manchesterunited.svg';
 import spursLogo from '../assets/images/logos/spurs.png';
 
-// --- ข้อมูลสำหรับ Sidebar ---
 const fixturesData = [
   { homeTeam: 'ARS', awayTeam: 'NOT', homeLogo: arsenalLogo, awayLogo: nottinghamLogo, time: '18:30' },
   { homeTeam: 'BOU', awayTeam: 'BHA', homeLogo: bournemouthLogo, awayLogo: brightonLogo, time: '21:00' },
@@ -31,7 +29,6 @@ const resultsData = [
 const Home = () => {
   return (
     <div className="home-page">
-      {/* Main Content (Left Column) */}
       <div className="main-content-area">
         <div className="featured-article card">
           <img src={mainArticleImage} alt="Featured analysis" className="featured-image"/>
@@ -42,7 +39,6 @@ const Home = () => {
         </div>
       </div>
 
-      {/* Sidebar (Right Column) */}
       <aside className="sidebar-area">
         <div className="sidebar-box card">
           <h4>Fixtures</h4>

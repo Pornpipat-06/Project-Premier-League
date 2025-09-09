@@ -22,8 +22,6 @@ body {
   box-sizing: border-box;
 }
 
-/* --- Added Reusable Card Style --- */
-/* เราจะใช้ class นี้กับกล่องเนื้อหาต่างๆ เพื่อให้มีดีไซน์เหมือนกัน */
 .card {
   background-color: #ffffff;
   border-radius: 8px;

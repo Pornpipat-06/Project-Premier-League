@@ -20,7 +20,6 @@ import fulhamLogo from '../assets/images/logos/fulham.svg';
 import liverpoolLogo from '../assets/images/logos/liverpool.png';
 
 
-// ข้อมูลจำลองโปรแกรมการแข่งขัน (อัปเดตสมบูรณ์แล้ว)
 const matchesData = {
   "Saturday 13 September 2025": [
     { homeTeam: 'Arsenal', homeLogo: arsenalLogo, awayTeam: 'Nottingham Forest', awayLogo: nottinghamLogo, time: '18:30' },
@@ -40,7 +39,6 @@ const Matches = () => {
   return (
     <div className="matches-page">
       <div className="match-filters card">
-        {/* ส่วนของ Filter (ตอนนี้เป็นแค่ UI ยังไม่มีฟังก์ชัน) */}
         <select><option>Season 2025/2026</option></select>
         <select><option>Premier League</option></select>
         <select><option>All Match Day</option></select>

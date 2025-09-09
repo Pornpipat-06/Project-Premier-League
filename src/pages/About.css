@@ -16,8 +16,8 @@
 }
 
 .about-card h2 {
-  color: #37003c; /* Premier League Purple */
-  border-bottom: 2px solid #e90052; /* Premier League Pink */
+  color: #37003c; 
+  border-bottom: 2px solid #e90052; 
   padding-bottom: 0.5rem;
   margin-bottom: 1.5rem;
 }

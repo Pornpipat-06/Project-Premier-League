@@ -1,8 +1,7 @@
 import React from 'react';
 import './Standing.css';
 
-// --- !! สำคัญ !! ---
-// แก้ไขชื่อไฟล์โลโก้ข้างล่างนี้ให้ตรงกับชื่อไฟล์จริงที่คุณมี
+
 import arsenalLogo from '../assets/images/logos/arsenal.png';
 import mancityLogo from '../assets/images/logos/manchestercity.png';
 import liverpoolLogo from '../assets/images/logos/liverpool.png';
@@ -21,7 +20,6 @@ import brentfordLogo from '../assets/images/logos/brentford.png';
 import evertonLogo from '../assets/images/logos/everton.png';
 import nottinghamLogo from '../assets/images/logos/nottingham.png';
 
-// ข้อมูลจำลองตารางคะแนน 17 ทีม
 const standingData = [
   { pos: 1, logo: mancityLogo, club: 'Manchester City', mp: 5, w: 5, d: 0, l: 0, gf: 15, ga: 2, gd: 13, pts: 15, form: ['W', 'W', 'W'] },
   { pos: 2, logo: arsenalLogo, club: 'Arsenal', mp: 5, w: 4, d: 1, l: 0, gf: 12, ga: 4, gd: 8, pts: 13, form: ['W', 'W', 'D'] },

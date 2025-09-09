@@ -49,7 +49,7 @@
 .team-cell {
   display: flex;
   align-items: center;
-  gap: 1rem; /* ระยะห่างระหว่างโลโก้กับชื่อ */
+  gap: 1rem; 
   text-align: left;
 }
 

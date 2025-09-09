@@ -1,0 +1,93 @@
+.home-page {
+  display: flex;
+  gap: 1.5rem;
+  padding: 1rem 0;
+}
+
+.main-content-area {
+  flex: 2;
+}
+
+.sidebar-area {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+.featured-article {
+  padding: 0;
+  overflow: hidden;
+}
+
+.featured-image {
+  width: 100%;
+  display: block;
+}
+
+.article-text {
+  padding: 1rem 1.5rem;
+}
+
+.article-text h3 {
+  margin: 0 0 0.5rem 0;
+  font-size: 1.5rem;
+}
+
+.article-text p {
+  margin: 0;
+  color: #555;
+}
+
+.sidebar-box {
+  padding: 1.5rem;
+}
+
+.sidebar-box h4 {
+  margin: 0 0 1rem 0;
+  border-bottom: 1px solid #eee;
+  padding-bottom: 0.5rem;
+}
+
+/* --- โค้ดใหม่สำหรับแถวการแข่งขันใน Sidebar --- */
+.mini-match-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0.75rem 0;
+  font-weight: 500;
+}
+
+.sidebar-team-logo {
+  width: 24px;
+  height: 24px;
+}
+
+.team-name {
+  width: 40px; /* กำหนดความกว้างให้ชื่อย่อของทีม */
+  text-align: center;
+}
+
+.match-info-box {
+  font-size: 0.9rem;
+  color: #37003c;
+  border: 1px solid #ddd;
+  padding: 0.25rem 0.5rem;
+  border-radius: 4px;
+  background-color: #f9f9f9;
+  min-width: 50px;
+  text-align: center;
+}
+
+.match-info-box.score {
+  font-weight: bold;
+}
+
+.view-all-link {
+  display: block;
+  text-align: right;
+  margin-top: 1rem;
+  color: #e90052;
+  text-decoration: none;
+  font-weight: bold;
+}

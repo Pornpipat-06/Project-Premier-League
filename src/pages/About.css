@@ -1,0 +1,49 @@
+.about-page {
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  padding: 3rem 1rem;
+  min-height: 70vh;
+}
+
+.about-card {
+  background-color: #ffffff;
+  padding: 2rem 2.5rem;
+  border-radius: 10px;
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+  max-width: 800px;
+  width: 100%;
+}
+
+.about-card h2 {
+  color: #37003c; /* Premier League Purple */
+  border-bottom: 2px solid #e90052; /* Premier League Pink */
+  padding-bottom: 0.5rem;
+  margin-bottom: 1.5rem;
+}
+
+.about-card h3 {
+  color: #333;
+  margin-top: 2rem;
+}
+
+.about-card p, .about-card ul {
+  line-height: 1.8;
+  color: #555;
+}
+
+.about-card ul {
+  list-style-type: disc;
+  padding-left: 20px;
+}
+
+.about-card li {
+  margin-bottom: 0.5rem;
+}
+
+.about-card .credit {
+  text-align: center;
+  font-style: italic;
+  color: #888;
+  margin-top: 2rem;
+}

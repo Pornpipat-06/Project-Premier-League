@@ -1,0 +1,78 @@
+.matches-page {
+  padding: 1rem 0;
+}
+
+.match-filters {
+  display: flex;
+  gap: 1rem;
+  padding: 1rem;
+  margin-bottom: 1.5rem;
+}
+
+.match-filters select {
+  padding: 0.5rem;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+  background-color: #f9f9f9;
+  flex-grow: 1;
+}
+
+.match-day-group {
+  padding: 1.5rem;
+  margin-bottom: 1.5rem;
+}
+
+.match-date-header, .match-day-group h4 {
+  text-align: center;
+  color: #333;
+  margin: 0 0 1rem 0;
+}
+
+.match-day-group h4 {
+  font-weight: 400;
+  color: #666;
+  margin-bottom: 1.5rem;
+}
+
+.match-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1rem 0;
+  border-bottom: 1px solid #eee;
+}
+
+.match-row:last-child {
+  border-bottom: none;
+}
+
+.team-info {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  width: 40%;
+  font-size: 1.2rem;
+  font-weight: 500;
+}
+
+.home-team {
+  justify-content: flex-end;
+}
+
+.away-team {
+  justify-content: flex-start;
+}
+
+.team-logo {
+  width: 40px;
+  height: 40px;
+}
+
+.match-time {
+  background-color: #f0f2f5;
+  border: 1px solid #ddd;
+  padding: 0.5rem 1rem;
+  border-radius: 5px;
+  font-weight: bold;
+  color: #37003c;
+}

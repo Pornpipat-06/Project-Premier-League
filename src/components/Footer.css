@@ -1,0 +1,13 @@
+.footer {
+  background-color: #37003c; /* ใช้สีม่วงเดียวกับ Header */
+  color: #a9a9a9; /* สีเทาอ่อนๆ เพื่อให้อ่านสบายตา */
+  padding: 2rem 0;
+  text-align: center;
+  margin-top: auto; /* ดัน Footer ให้อยู่ด้านล่างสุดเสมอ */
+  width: 100%;
+}
+
+.footer-content p {
+  margin: 0.5rem 0;
+  font-size: 0.9rem;
+}

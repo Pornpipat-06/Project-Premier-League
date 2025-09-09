@@ -1,0 +1,63 @@
+.standing-page {
+  padding: 2rem;
+  max-width: 1200px;
+  margin: auto;
+}
+
+.standing-table {
+  width: 100%;
+  border-collapse: collapse;
+  background-color: white;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+}
+
+.standing-table th, .standing-table td {
+  padding: 0.8rem 1rem;
+  text-align: center;
+  border-bottom: 1px solid #eee;
+}
+
+.standing-table thead {
+  background-color: #f4f4f4;
+  font-weight: bold;
+}
+
+.standing-table .team-cell {
+  text-align: left;
+}
+
+.standing-table .points {
+  font-weight: bold;
+}
+
+.form-indicator {
+  display: inline-block;
+  width: 24px;
+  height: 24px;
+  line-height: 24px;
+  border-radius: 50%;
+  color: white;
+  font-weight: bold;
+  margin: 0 2px;
+  font-size: 0.9rem;
+}
+
+.standing-table .club-header {
+  text-align: left;
+}
+
+.team-cell {
+  display: flex;
+  align-items: center;
+  gap: 1rem; /* ระยะห่างระหว่างโลโก้กับชื่อ */
+  text-align: left;
+}
+
+.team-logo-small {
+  width: 28px;
+  height: 28px;
+}
+
+.form-w { background-color: #00b37e; }
+.form-d { background-color: #ffc107; }
+.form-l { background-color: #dc3545; }

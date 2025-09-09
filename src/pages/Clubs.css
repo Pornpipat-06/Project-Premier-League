@@ -1,0 +1,32 @@
+.clubs-page {
+  padding: 2rem;
+}
+
+.clubs-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+  gap: 1.5rem;
+}
+
+.club-card {
+  background-color: white;
+  border-radius: 8px;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+  overflow: hidden;
+  text-align: center;
+}
+
+.stadium-img {
+  width: 100%;
+  height: 150px;
+  object-fit: cover;
+}
+
+.club-info {
+  padding: 1rem;
+}
+
+.club-info h3 {
+  margin: 0;
+  font-size: 1.2rem;
+}
